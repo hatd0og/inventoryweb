@@ -1,0 +1,38 @@
+.label-style {
+        font-weight: bold;
+    }
+
+    .total-products {
+        color: blue;
+    }
+
+    .notifications {
+        color: green;
+    }
+
+    .anomalies {
+        color: red;
+    }
+nav{
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  background-image: linear-gradient(to left, #4682b4, #3d59ab);
+}
+.navbar-brand {
+  padding-left: 10px; /* Adjust the padding value as needed */
+}
+a:hover{
+  text-decoration: none;
+}
+
+.vertical-textarea {
+    width: 200px; /* Adjust the width as needed */
+    height: 200px; /* Adjust the height as needed */
+    resize: none; /* Prevent resizing */
+    overflow-x: hidden; /* Hide horizontal overflow */
+    overflow-y: auto; /* Enable vertical scrolling */
+    writing-mode: vertical-rl; /* Set vertical writing mode */
+    padding: 10px; /* Adjust padding as needed */
+    box-sizing: border-box; /* Include padding and border in the total width and height */
+    border: 1px solid #ccc; /* Add border for clarity */
+}
+
